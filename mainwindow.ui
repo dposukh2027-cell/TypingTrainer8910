@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>MainWindow</class>
+
+<widget class="QMainWindow" name="MainWindow">
+
+<property name="windowTitle">
+<string>TypingTrainer</string>
+</property>
+
+<widget class="QWidget" name="centralwidget">
+
+<layout class="QVBoxLayout">
+
+<item>
+<widget class="QStackedWidget" name="stackedWidget">
+
+<!-- START SCREEN -->
+
+<widget class="QWidget">
+
+<layout class="QVBoxLayout">
+
+<item>
+<widget class="QComboBox" name="comboLessons"/>
+</item>
+
+<item>
+<layout class="QHBoxLayout">
+
+<item>
+<widget class="QPushButton" name="btnRandom">
+<property name="text">
+<string>Random lesson</string>
+</property>
+</widget>
+</item>
+
+<item>
+<widget class="QPushButton" name="btnReload">
+<property name="text">
+<string>Reload lessons</string>
+</property>
+</widget>
+</item>
+
+</layout>
+</item>
+
+<item>
+<widget class="QPushButton" name="btnStart">
+<property name="text">
+<string>Start</string>
+</property>
+</widget>
+</item>
+
+</layout>
+
+</widget>
+
+<!-- SESSION -->
+
+<widget class="QWidget">
+
+<layout class="QVBoxLayout">
+
+<item>
+<widget class="QTextEdit" name="textLesson"/>
+</item>
+
+<item>
+<widget class="QLineEdit" name="editTyping"/>
+</item>
+
+</layout>
+
+</widget>
+
+<!-- RESULTS -->
+
+<widget class="QWidget">
+
+<layout class="QVBoxLayout">
+
+<item>
+<widget class="QLabel">
+<property name="text">
+<string>Results</string>
+</property>
+</widget>
+</item>
+
+</layout>
+
+</widget>
+
+</widget>
+</item>
+
+</layout>
+
+</widget>
+
+</widget>
+
+<resources/>
+<connections/>
+
+</ui>
